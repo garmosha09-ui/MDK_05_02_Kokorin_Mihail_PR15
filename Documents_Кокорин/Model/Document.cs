@@ -1,0 +1,20 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Documents_Кокорин.Model
+{
+    public class Document
+    {
+        public int Id { get; set; }
+        public string Src { get; set; }
+        public string Name { get; set; }
+        public string User { get; set; }
+        public int Id_document { get; set; }
+        public DateTime Date { get; set; }
+        public int Status { get; set; }
+        public string Vector { get; set; }
+    }
+}
