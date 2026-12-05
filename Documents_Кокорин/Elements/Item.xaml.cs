@@ -44,7 +44,7 @@ namespace Documents_Кокорин.Elements
         private void DeleteDocument(object sender, RoutedEventArgs e)
         {
             Document.Delete();
-            MainWindow.init.AllDocuments = new DocumentContext().AllDocuments();
+            MainWindow.init.AllDocuments = new DocumentContext().AllDocuments(); 
             MainWindow.init.OpenPages(MainWindow.pages.main);
         }
     }
